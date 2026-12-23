@@ -1,7 +1,5 @@
 ﻿# Daytona Docs Drift Demo
 
-This tiny repository is used by the Daytona guide to practice a docs-drift repair workflow with Omni Engineer and Claude Engineer.
-
 ## Start the demo
 
 ```bash
